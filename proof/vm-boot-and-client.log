@@ -1,0 +1,120 @@
+---> Starting sshd
+---> Starting misc
+
+To exit QEMU, type <ctrl>a x
+
+Process count:25
+Startup complete
+QNX xrce 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+xrce: ===== QNX Micro XRCE-DDS client =====
+QNX xrce 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+enc0: flags=0 metric 0 mtu 1536
+lo0: flags=8049<UP,LOOPBACK,RUNNING,MULTICAST> metric 0 mtu 16384
+	inet 127.0.0.1 netmask 0xff000000
+pflog0: flags=0 metric 0 mtu 33152
+pfsync0: flags=0 metric 0 mtu 1500
+vtnet0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> metric 0 mtu 1500
+	inet 10.0.2.15 netmask 0xffffff00 broadcast 10.0.2.255
+xrce: subscriber + publisher against 10.0.2.2:8888
+Send topic: Hello DDS world!, id: 1
+Send topic: Hello DDS world!, id: 2
+Received topic: Hello DDS world!, id: 2
+Send topic: Hello DDS world!, id: 3
+Received topic: Hello DDS world!, id: 3
+Send topic: Hello DDS world!, id: 4
+Received topic: Hello DDS world!, id: 4
+Send topic: Hello DDS world!, id: 5
+Received topic: Hello DDS world!, id: 5
+Send topic: Hello DDS world!, id: 6
+Received topic: Hello DDS world!, id: 6
+Send topic: Hello DDS world!, id: 7
+Received topic: Hello DDS world!, id: 7
+Send topic: Hello DDS world!, id: 8
+Received topic: Hello DDS world!, id: 8
+Send topic: Hello DDS world!, id: 9
+Received topic: Hello DDS world!, id: 9
+Send topic: Hello DDS world!, id: 10
+Received topic: Hello DDS world!, id: 10
+Send topic: Hello DDS world!, id: 11
+Received topic: Hello DDS world!, id: 11
+Send topic: Hello DDS world!, id: 12
+Received topic: Hello DDS world!, id: 12
+Send topic: Hello DDS world!, id: 13
+Received topic: Hello DDS world!, id: 13
+Send topic: Hello DDS world!, id: 14
+Received topic: Hello DDS world!, id: 14
+Send topic: Hello DDS world!, id: 15
+Received topic: Hello DDS world!, id: 15
+Send topic: Hello DDS world!, id: 16
+Received topic: Hello DDS world!, id: 16
+Send topic: Hello DDS world!, id: 17
+Received topic: Hello DDS world!, id: 17
+Send topic: Hello DDS world!, id: 18
+Received topic: Hello DDS world!, id: 18
+Send topic: Hello DDS world!, id: 19
+Received topic: Hello DDS world!, id: 19
+Send topic: Hello DDS world!, id: 20
+Received topic: Hello DDS world!, id: 20
+Send topic: Hello DDS world!, id: 21
+Received topic: Hello DDS world!, id: 21
+Send topic: Hello DDS world!, id: 22
+Received topic: Hello DDS world!, id: 22
+Send topic: Hello DDS world!, id: 23
+Received topic: Hello DDS world!, id: 23
+Send topic: Hello DDS world!, id: 24
+Received topic: Hello DDS world!, id: 24
+Send topic: Hello DDS world!, id: 25
+Received topic: Hello DDS world!, id: 25
+Send topic: Hello DDS world!, id: 26
+Received topic: Hello DDS world!, id: 26
+Send topic: Hello DDS world!, id: 27
+Received topic: Hello DDS world!, id: 27
+Send topic: Hello DDS world!, id: 28
+Received topic: Hello DDS world!, id: 28
+Send topic: Hello DDS world!, id: 29
+Received topic: Hello DDS world!, id: 29
+Send topic: Hello DDS world!, id: 30
+Received topic: Hello DDS world!, id: 30
+Send topic: Hello DDS world!, id: 31
+Received topic: Hello DDS world!, id: 31
+Send topic: Hello DDS world!, id: 32
+Received topic: Hello DDS world!, id: 32
+Send topic: Hello DDS world!, id: 33
+Received topic: Hello DDS world!, id: 33
+Send topic: Hello DDS world!, id: 34
+Received topic: Hello DDS world!, id: 34
+Send topic: Hello DDS world!, id: 35
+Received topic: Hello DDS world!, id: 35
+Send topic: Hello DDS world!, id: 36
+Received topic: Hello DDS world!, id: 36
+Send topic: Hello DDS world!, id: 37
+Received topic: Hello DDS world!, id: 37
+Send topic: Hello DDS world!, id: 38
+Received topic: Hello DDS world!, id: 38
+Send topic: Hello DDS world!, id: 39
+Received topic: Hello DDS world!, id: 39
+Send topic: Hello DDS world!, id: 40
+Received topic: Hello DDS world!, id: 40
+xrce: publisher exited rc=0, restarting
+Send topic: Hello DDS world!, id: 1
+Send topic: Hello DDS world!, id: 2
+Received topic: Hello DDS world!, id: 2
+Send topic: Hello DDS world!, id: 3
+Received topic: Hello DDS world!, id: 3
+Send topic: Hello DDS world!, id: 4
+Received topic: Hello DDS world!, id: 4
+Send topic: Hello DDS world!, id: 5
+Received topic: Hello DDS world!, id: 5
+Send topic: Hello DDS world!, id: 6
+Received topic: Hello DDS world!, id: 6
+Send topic: Hello DDS world!, id: 7
+Received topic: Hello DDS world!, id: 7
+Send topic: Hello DDS world!, id: 8
+Received topic: Hello DDS world!, id: 8
+Send topic: Hello DDS world!, id: 9
+Received topic: Hello DDS world!, id: 9
+Send topic: Hello DDS world!, id: 10
+Received topic: Hello DDS world!, id: 10
+Send topic: Hello DDS world!, id: 11
+Received topic: Hello DDS world!, id: 11
+Send topic: Hello DDS world!, id: 12

@@ -1,0 +1,104 @@
+From 112d6f87c3eb51c3b842b0dd957136e345155001 Mon Sep 17 00:00:00 2001
+From: kamalbuilds <geniusamansingh@gmail.com>
+Date: Tue, 15 Dec 2026 22:56:14 +0530
+Subject: [PATCH] Add QNX 8.0 platform support
+
+Treat CMAKE_SYSTEM_NAME QNX as a POSIX platform (poll based UDP/TCP/serial
+transports), link libsocket, include sys/socket.h in ip_posix.c for AF_INET,
+and provide toolchains/qnx_toolchain.cmake for qcc (SDP 8.0, x86_64 and aarch64le).
+---
+ CMakeLists.txt                        |  5 +++-
+ src/c/profile/transport/ip/ip_posix.c |  2 --
+ toolchains/qnx_toolchain.cmake        | 36 +++++++++++++++++++++++++++
+ 3 files changed, 40 insertions(+), 3 deletions(-)
+ create mode 100644 toolchains/qnx_toolchain.cmake
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 4921cf0..84dd48c 100755
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -148,6 +148,8 @@ elseif(CMAKE_SYSTEM_NAME STREQUAL "Windows")
+     set(UCLIENT_PLATFORM_WINDOWS ON)
+ elseif(CMAKE_SYSTEM_NAME STREQUAL "Darwin")
+     set(UCLIENT_PLATFORM_MACOS ON)
++elseif(CMAKE_SYSTEM_NAME STREQUAL "QNX")
++    set(UCLIENT_PLATFORM_QNX ON)
+ elseif(CMAKE_SYSTEM_NAME STREQUAL "Generic")
+     if(PLATFORM_NAME STREQUAL "nuttx")
+         set(UCLIENT_PLATFORM_NUTTX ON)
+@@ -162,7 +164,7 @@ elseif(CMAKE_SYSTEM_NAME STREQUAL "Generic")
+     endif()
+ endif()
+ 
+-if(UCLIENT_PLATFORM_LINUX OR UCLIENT_PLATFORM_MACOS OR UCLIENT_PLATFORM_NUTTX OR UCLIENT_PLATFORM_ZEPHYR)
++if(UCLIENT_PLATFORM_LINUX OR UCLIENT_PLATFORM_MACOS OR UCLIENT_PLATFORM_QNX OR UCLIENT_PLATFORM_NUTTX OR UCLIENT_PLATFORM_ZEPHYR)
+     set(UCLIENT_PLATFORM_POSIX ON)
+ endif()
+ 
+@@ -364,6 +366,7 @@ target_link_libraries(${PROJECT_NAME}
+     PRIVATE
+         $<$<BOOL:$<PLATFORM_ID:Linux>>:rt>
+         $<$<BOOL:$<PLATFORM_ID:Linux>>:${CMAKE_THREAD_LIBS_INIT}>
++        $<$<BOOL:$<PLATFORM_ID:QNX>>:socket>
+     )
+ target_include_directories(${PROJECT_NAME}
+     PUBLIC
+diff --git a/src/c/profile/transport/ip/ip_posix.c b/src/c/profile/transport/ip/ip_posix.c
+index 105a710..c8fe498 100644
+--- a/src/c/profile/transport/ip/ip_posix.c
++++ b/src/c/profile/transport/ip/ip_posix.c
+@@ -16,9 +16,7 @@
+ #include <uxr/client/config.h>
+ 
+ #include <arpa/inet.h>
+-#if defined(UCLIENT_PLATFORM_POSIX_NOPOLL)
+ #include <sys/socket.h>
+-#endif /* if defined(UCLIENT_PLATFORM_POSIX) */
+ 
+ bool uxr_ip_to_locator(
+         char const* ip,
+diff --git a/toolchains/qnx_toolchain.cmake b/toolchains/qnx_toolchain.cmake
+new file mode 100644
+index 0000000..877a32e
+--- /dev/null
++++ b/toolchains/qnx_toolchain.cmake
+@@ -0,0 +1,36 @@
++# Cross toolchain for QNX SDP 8.0 (qcc, GCC 12.2). Source qnxsdp-env.sh before configuring.
++# Usage: QNX_TARGET_ARCH=aarch64le cmake -DCMAKE_TOOLCHAIN_FILE=toolchains/qnx_toolchain.cmake ..
++# The architecture comes from the QNX_TARGET_ARCH environment variable (default x86_64) so the
++# Micro CDR sub-build, which receives only the toolchain file, targets the same CPU.
++set(CMAKE_SYSTEM_NAME QNX)
++set(CMAKE_SYSTEM_VERSION 8.0.0)
++
++if(NOT DEFINED QNX_TARGET_ARCH)
++    if(DEFINED ENV{QNX_TARGET_ARCH})
++        set(QNX_TARGET_ARCH $ENV{QNX_TARGET_ARCH})
++    else()
++        set(QNX_TARGET_ARCH x86_64)
++    endif()
++endif()
++if(QNX_TARGET_ARCH STREQUAL "aarch64le")
++    set(CMAKE_SYSTEM_PROCESSOR aarch64)
++else()
++    set(CMAKE_SYSTEM_PROCESSOR x86_64)
++endif()
++
++if(NOT DEFINED ENV{QNX_HOST} OR NOT DEFINED ENV{QNX_TARGET})
++    message(FATAL_ERROR "QNX_HOST/QNX_TARGET unset: source qnxsdp-env.sh first")
++endif()
++
++set(CMAKE_C_COMPILER   $ENV{QNX_HOST}/usr/bin/qcc)
++set(CMAKE_CXX_COMPILER $ENV{QNX_HOST}/usr/bin/q++)
++set(CMAKE_C_COMPILER_TARGET   gcc_nto${QNX_TARGET_ARCH})
++set(CMAKE_CXX_COMPILER_TARGET gcc_nto${QNX_TARGET_ARCH}_cxx)
++set(CMAKE_AR     $ENV{QNX_HOST}/usr/bin/nto${CMAKE_SYSTEM_PROCESSOR}-ar CACHE FILEPATH "")
++set(CMAKE_RANLIB $ENV{QNX_HOST}/usr/bin/nto${CMAKE_SYSTEM_PROCESSOR}-ranlib CACHE FILEPATH "")
++
++set(CMAKE_FIND_ROOT_PATH $ENV{QNX_TARGET} $ENV{QNX_TARGET}/${QNX_TARGET_ARCH})
++set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
++set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
++set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
++set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE BOTH)
+-- 
+2.52.0
+

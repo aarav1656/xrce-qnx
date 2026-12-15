@@ -1,0 +1,3 @@
+QNX xrce 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+vtnet0: flags=8843<UP,BROADCAST,RUNNING,SIMPLEX,MULTICAST> metric 0 mtu 1500
+	inet 10.0.2.15 netmask 0xffffff00 broadcast 10.0.2.255

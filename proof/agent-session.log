@@ -1,0 +1,16 @@
+
+
+# first and last DDS samples (HelloWorld payload "Hello DDS world!")
+[1797356012.332325] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356013.336391] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356014.340815] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356015.344250] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356016.351473] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356017.354502] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+...
+[1797356118.691294] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356118.691305] debug | DataReader.cpp | read_fn | [==>> DDS <<==] | client_key: 0x00000001, len: 25, data:  0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356119.696546] debug | DataWriter.cpp | write | [** <<DDS>> **] | client_key: 0x00000001, len: 25, data:  0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356119.696561] debug | DataReader.cpp | read_fn | [==>> DDS <<==] | client_key: 0x00000001, len: 25, data:  0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+
+# totals: 92 DataWriter.write, 81 DataReader.read_fn

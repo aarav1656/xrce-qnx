@@ -1,0 +1,6 @@
+Toolchain:  12.2.0	Version:  gcc_ntox86_64
+build/qnx-x86_64/examples/PublishHelloWorld/PublishHelloWorldClient: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /usr/lib/ldqnx-64.so.2, BuildID[md5/uuid]=54d349af1fcc77c27a2977f2216d3978, with debug_info, not stripped
+ 0x0000000000000001 (NEEDED)             Shared library: [libsocket.so.4]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]
+  [     0]  /usr/lib/ldqnx-64.so.2

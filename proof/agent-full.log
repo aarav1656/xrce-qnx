@@ -1,0 +1,1463 @@
+
+[1797356009.743394] info     | UDPv4AgentLinux.cpp | init                     | running...             | port: 8888
+[1797356009.743770] info     | Root.cpp           | set_verbose_level        | logger setup           | verbose_level: 6
+[1797356009.834993] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 13, data: 
+0000: 81 00 00 00 0B 01 05 00 1F 00 1F 00 80
+[1797356009.941865] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 13, data: 
+0000: 81 00 00 00 0B 01 05 00 1F 00 1F 00 80
+[1797356010.046513] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 13, data: 
+0000: 81 00 00 00 0B 01 05 00 1F 00 1F 00 80
+[1797356010.149054] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 13, data: 
+0000: 81 00 00 00 0B 01 05 00 1F 00 1F 00 80
+[1797356010.259343] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 12, data: 
+0000: 81 00 00 00 03 01 04 00 00 02 FF FE
+[1797356010.259710] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0x00000000, len: 14, data: 
+0000: 81 00 00 00 05 01 06 00 00 02 FF FE 00 00
+[1797356012.326166] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 24, data: 
+0000: 80 00 00 00 00 01 10 00 58 52 43 45 01 00 01 0F AA AA BB BB 81 00 FC 01
+[1797356012.326208] info     | Root.cpp           | create_client            | create                 | client_key: 0xAAAABBBB, session_id: 0x81
+[1797356012.326216] info     | SessionManager.hpp | establish_session        | session established    | client_key: 0xAAAABBBB, address: 127.0.0.1:26568
+[1797356012.326239] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 19, data: 
+0000: 81 00 00 00 04 01 0B 00 00 00 58 52 43 45 01 00 01 0F 00
+[1797356012.328267] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 388, data: 
+0000: 81 80 00 00 01 05 68 00 00 0A 00 11 01 02 00 00 59 00 00 00 3C 64 64 73 3E 3C 70 61 72 74 69 63
+0020: 69 70 61 6E 74 3E 3C 72 74 70 73 3E 3C 6E 61 6D 65 3E 64 65 66 61 75 6C 74 5F 78 72 63 65 5F 70
+0040: 61 72 74 69 63 69 70 61 6E 74 3C 2F 6E 61 6D 65 3E 3C 2F 72 74 70 73 3E 3C 2F 70 61 72 74 69 63
+0060: 69 70 61 6E 74 3E 3C 2F 64 64 73 3E 00 00 00 00 01 05 64 00 00 0B 00 12 02 02 00 00 56 00 00 00
+0080: 3C 64 64 73 3E 3C 74 6F 70 69 63 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69
+00A0: 63 3C 2F 6E 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61
+00C0: 74 61 54 79 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 64 73 3E 00 00 11 01 05 0F 00 00 0C 00 13
+00E0: 03 02 00 00 01 00 00 00 00 00 11 00 01 05 92 00 00 0D 00 15 05 02 00 00 84 00 00 00 3C 64 64 73
+0100: 3E 3C 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 74 6F 70 69 63 3E 3C 6B 69 6E 64 3E 4E 4F 5F 4B 45
+0120: 59 3C 2F 6B 69 6E 64 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69 63 3C 2F 6E
+0140: 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61 74 61 54 79
+0160: 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 2F 64 64 73 3E 00
+0180: 00 13 00 00
+[1797356012.329985] info     | ProxyClient.cpp    | create_participant       | participant created    | client_key: 0xAAAABBBB, participant_id: 0x001(1)
+[1797356012.330011] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 00 00 05 01 06 00 00 0A 00 11 00 00
+[1797356012.330018] info     | ProxyClient.cpp    | create_topic             | topic created          | client_key: 0xAAAABBBB, topic_id: 0x001(2), participant_id: 0x001(1)
+[1797356012.330025] info     | ProxyClient.cpp    | create_publisher         | publisher created      | client_key: 0xAAAABBBB, publisher_id: 0x001(3), participant_id: 0x001(1)
+[1797356012.330062] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 01 00 05 01 06 00 00 0B 00 12 00 00
+[1797356012.330074] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 02 00 05 01 06 00 00 0C 00 13 00 00
+[1797356012.330114] info     | ProxyClient.cpp    | create_datawriter        | datawriter created     | client_key: 0xAAAABBBB, datawriter_id: 0x001(5), publisher_id: 0x001(3)
+[1797356012.330135] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 03 00 05 01 06 00 00 0D 00 15 00 00
+[1797356012.330141] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356012.331021] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356012.331378] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356012.331640] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356012.331867] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356012.332317] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 01 00 07 01 1D 00 00 0E 00 15 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356012.332325] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356012.332342] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356013.336291] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 02 00 07 01 1D 00 00 0F 00 15 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356013.336391] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356013.336475] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356014.340741] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 03 00 07 01 1D 00 00 10 00 15 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356014.340815] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356014.340887] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356015.344184] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 04 00 07 01 1D 00 00 11 00 15 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 AE 79 5E
+[1797356015.344250] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356015.344326] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 05 00 00 00 80
+[1797356016.351408] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 05 00 07 01 1D 00 00 12 00 15 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356016.351473] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356016.351543] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 06 00 00 00 80
+[1797356017.354438] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 06 00 07 01 1D 00 00 13 00 15 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356017.354502] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356017.354588] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 07 00 00 00 80
+[1797356018.361245] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 07 00 07 01 1D 00 00 14 00 15 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356018.361311] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356018.361380] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 08 00 00 00 80
+[1797356019.364721] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 08 00 07 01 1D 00 00 15 00 15 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356019.364780] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356019.364841] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 09 00 00 00 80
+[1797356028.730082] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 24, data: 
+0000: 80 00 00 00 00 01 10 00 58 52 43 45 01 00 01 0F CC CC DD DD 81 00 FC 01
+[1797356028.730105] info     | Root.cpp           | create_client            | create                 | client_key: 0xCCCCDDDD, session_id: 0x81
+[1797356028.730112] info     | SessionManager.hpp | establish_session        | session established    | client_key: 0xCCCCDDDD, address: 127.0.0.1:36318
+[1797356028.730133] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 19, data: 
+0000: 81 00 00 00 04 01 0B 00 00 00 58 52 43 45 01 00 01 0F 00
+[1797356028.732571] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 388, data: 
+0000: 81 80 00 00 01 05 68 00 00 0A 00 11 01 02 00 00 59 00 00 00 3C 64 64 73 3E 3C 70 61 72 74 69 63
+0020: 69 70 61 6E 74 3E 3C 72 74 70 73 3E 3C 6E 61 6D 65 3E 64 65 66 61 75 6C 74 5F 78 72 63 65 5F 70
+0040: 61 72 74 69 63 69 70 61 6E 74 3C 2F 6E 61 6D 65 3E 3C 2F 72 74 70 73 3E 3C 2F 70 61 72 74 69 63
+0060: 69 70 61 6E 74 3E 3C 2F 64 64 73 3E 00 00 00 00 01 05 64 00 00 0B 00 12 02 02 00 00 56 00 00 00
+0080: 3C 64 64 73 3E 3C 74 6F 70 69 63 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69
+00A0: 63 3C 2F 6E 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61
+00C0: 74 61 54 79 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 64 73 3E 00 00 11 01 05 0F 00 00 0C 00 14
+00E0: 04 02 00 00 01 00 00 00 00 00 11 00 01 05 92 00 00 0D 00 16 06 02 00 00 84 00 00 00 3C 64 64 73
+0100: 3E 3C 64 61 74 61 5F 72 65 61 64 65 72 3E 3C 74 6F 70 69 63 3E 3C 6B 69 6E 64 3E 4E 4F 5F 4B 45
+0120: 59 3C 2F 6B 69 6E 64 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69 63 3C 2F 6E
+0140: 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61 74 61 54 79
+0160: 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 61 74 61 5F 72 65 61 64 65 72 3E 3C 2F 64 64 73 3E 00
+0180: 00 14 00 00
+[1797356028.733140] info     | ProxyClient.cpp    | create_participant       | participant created    | client_key: 0xCCCCDDDD, participant_id: 0x001(1)
+[1797356028.733166] info     | ProxyClient.cpp    | create_topic             | topic created          | client_key: 0xCCCCDDDD, topic_id: 0x001(2), participant_id: 0x001(1)
+[1797356028.733171] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 14, data: 
+0000: 81 80 00 00 05 01 06 00 00 0A 00 11 00 00
+[1797356028.733175] info     | ProxyClient.cpp    | create_subscriber        | subscriber created     | client_key: 0xCCCCDDDD, subscriber_id: 0x001(4), participant_id: 0x001(1)
+[1797356028.733179] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 14, data: 
+0000: 81 80 01 00 05 01 06 00 00 0B 00 12 00 00
+[1797356028.733186] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 14, data: 
+0000: 81 80 02 00 05 01 06 00 00 0C 00 14 00 00
+[1797356028.733261] info     | ProxyClient.cpp    | create_datareader        | datareader created     | client_key: 0xCCCCDDDD, datareader_id: 0x001(6), subscriber_id: 0x001(4)
+[1797356028.733295] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 14, data: 
+0000: 81 80 03 00 05 01 06 00 00 0D 00 16 00 00
+[1797356028.733308] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356028.734042] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356028.734476] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356028.734677] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356028.734885] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356028.735132] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 24, data: 
+0000: 81 80 01 00 08 01 10 00 00 0E 00 16 80 00 00 01 FF FF 00 00 00 00 00 00
+[1797356028.735181] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356031.772653] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 24, data: 
+0000: 80 00 00 00 00 01 10 00 58 52 43 45 01 00 01 0F AA AA BB BB 81 00 FC 01
+[1797356031.772708] info     | SessionManager.hpp | establish_session        | session re-established | client_key: 0xAAAABBBB, address: 127.0.0.1:17607
+[1797356031.772757] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 19, data: 
+0000: 81 00 00 00 04 01 0B 00 00 00 58 52 43 45 01 00 01 0F 00
+[1797356031.777254] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 388, data: 
+0000: 81 80 00 00 01 05 68 00 00 0A 00 11 01 02 00 00 59 00 00 00 3C 64 64 73 3E 3C 70 61 72 74 69 63
+0020: 69 70 61 6E 74 3E 3C 72 74 70 73 3E 3C 6E 61 6D 65 3E 64 65 66 61 75 6C 74 5F 78 72 63 65 5F 70
+0040: 61 72 74 69 63 69 70 61 6E 74 3C 2F 6E 61 6D 65 3E 3C 2F 72 74 70 73 3E 3C 2F 70 61 72 74 69 63
+0060: 69 70 61 6E 74 3E 3C 2F 64 64 73 3E 00 00 00 00 01 05 64 00 00 0B 00 12 02 02 00 00 56 00 00 00
+0080: 3C 64 64 73 3E 3C 74 6F 70 69 63 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69
+00A0: 63 3C 2F 6E 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61
+00C0: 74 61 54 79 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 64 73 3E 00 00 11 01 05 0F 00 00 0C 00 13
+00E0: 03 02 00 00 01 00 00 00 00 00 11 00 01 05 92 00 00 0D 00 15 05 02 00 00 84 00 00 00 3C 64 64 73
+0100: 3E 3C 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 74 6F 70 69 63 3E 3C 6B 69 6E 64 3E 4E 4F 5F 4B 45
+0120: 59 3C 2F 6B 69 6E 64 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69 63 3C 2F 6E
+0140: 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61 74 61 54 79
+0160: 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 2F 64 64 73 3E 00
+0180: 00 13 00 00
+[1797356031.777287] debug    | ProxyClient.cpp    | delete_object_unlock     | object deleted         | client_key: 0xAAAABBBB, object_id: 0x0001
+[1797356031.778447] info     | ProxyClient.cpp    | create_participant       | participant created    | client_key: 0xAAAABBBB, participant_id: 0x001(1)
+[1797356031.778466] debug    | ProxyClient.cpp    | delete_object_unlock     | object deleted         | client_key: 0xAAAABBBB, object_id: 0x0001
+[1797356031.778493] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 00 00 05 01 06 00 00 0A 00 11 00 00
+[1797356031.778503] info     | ProxyClient.cpp    | create_topic             | topic created          | client_key: 0xAAAABBBB, topic_id: 0x001(2), participant_id: 0x001(1)
+[1797356031.778511] debug    | ProxyClient.cpp    | delete_object_unlock     | object deleted         | client_key: 0xAAAABBBB, object_id: 0x0001
+[1797356031.778521] info     | ProxyClient.cpp    | create_publisher         | publisher created      | client_key: 0xAAAABBBB, publisher_id: 0x001(3), participant_id: 0x001(1)
+[1797356031.778540] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 01 00 05 01 06 00 00 0B 00 12 00 00
+[1797356031.778557] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 02 00 05 01 06 00 00 0C 00 13 00 00
+[1797356031.779785] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0B 01 05 00 00 00 02 00 80
+[1797356031.779831] debug    | ProxyClient.cpp    | delete_object_unlock     | object deleted         | client_key: 0xAAAABBBB, object_id: 0x0001
+[1797356031.779940] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356031.779956] info     | ProxyClient.cpp    | create_datawriter        | datawriter created     | client_key: 0xAAAABBBB, datawriter_id: 0x001(5), publisher_id: 0x001(3)
+[1797356031.779998] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 03 00 05 01 06 00 00 0D 00 15 00 00
+[1797356031.780012] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356031.780453] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356031.780870] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356031.781426] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356031.781808] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356031.783075] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 01 00 07 01 1D 00 00 0E 00 15 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356031.783096] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356031.783119] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356032.787439] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 02 00 07 01 1D 00 00 0F 00 15 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356032.787566] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356032.787578] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356032.787678] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356032.787734] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 04 00 09 01 1D 00 00 0E 00 16 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356032.793668] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 05 00 00 00 80
+[1797356033.798318] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 03 00 07 01 1D 00 00 10 00 15 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356033.798466] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356033.798477] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356033.798598] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356033.798655] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 05 00 09 01 1D 00 00 0E 00 16 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356033.803641] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 06 00 00 00 80
+[1797356034.805189] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 04 00 07 01 1D 00 00 11 00 15 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 7E D2 2E
+[1797356034.805333] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356034.805348] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356034.805442] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 05 00 00 00 80
+[1797356034.805492] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 06 00 09 01 1D 00 00 0E 00 16 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356034.810028] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 07 00 00 00 80
+[1797356035.813461] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 05 00 07 01 1D 00 00 12 00 15 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356035.813612] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356035.813627] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356035.813731] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 06 00 00 00 80
+[1797356035.813771] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 07 00 09 01 1D 00 00 0E 00 16 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356035.817894] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 08 00 00 00 80
+[1797356036.819233] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 06 00 07 01 1D 00 00 13 00 15 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356036.819378] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356036.819394] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356036.819499] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 07 00 00 00 80
+[1797356036.819550] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 08 00 09 01 1D 00 00 0E 00 16 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356036.824462] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 09 00 00 00 80
+[1797356037.826280] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 07 00 07 01 1D 00 00 14 00 15 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356037.826421] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356037.826433] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356037.826519] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 08 00 00 00 80
+[1797356037.826562] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 09 00 09 01 1D 00 00 0E 00 16 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356037.830708] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0A 00 00 00 80
+[1797356038.839044] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 08 00 07 01 1D 00 00 15 00 15 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356038.839193] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356038.839211] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356038.839315] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 09 00 00 00 80
+[1797356038.839375] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 0A 00 09 01 1D 00 00 0E 00 16 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356038.843653] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0B 00 00 00 80
+[1797356039.846909] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 09 00 07 01 1D 00 00 16 00 15 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356039.847049] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356039.847060] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356039.847152] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0A 00 00 00 80
+[1797356039.847199] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 0B 00 09 01 1D 00 00 0E 00 16 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356039.851444] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0C 00 00 00 80
+[1797356040.863594] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0A 00 07 01 1D 00 00 17 00 15 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356040.863730] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356040.863738] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356040.863834] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0B 00 00 00 80
+[1797356040.863883] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 0C 00 09 01 1D 00 00 0E 00 16 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356040.867304] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0D 00 00 00 80
+[1797356041.871918] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0B 00 07 01 1D 00 00 18 00 15 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356041.872041] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356041.872049] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356041.872131] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0C 00 00 00 80
+[1797356041.872181] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 0D 00 09 01 1D 00 00 0E 00 16 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356041.875440] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0E 00 00 00 80
+[1797356042.879077] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0C 00 07 01 1D 00 00 19 00 15 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 7E D2 2E
+[1797356042.879208] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356042.879217] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356042.879318] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0D 00 00 00 80
+[1797356042.879374] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 0E 00 09 01 1D 00 00 0E 00 16 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356042.882437] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0F 00 00 00 80
+[1797356043.886044] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0D 00 07 01 1D 00 00 1A 00 15 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356043.886181] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356043.886193] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356043.886318] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0E 00 00 00 80
+[1797356043.886376] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 0F 00 09 01 1D 00 00 0E 00 16 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356043.890013] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 10 00 00 00 80
+[1797356044.894761] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0E 00 07 01 1D 00 00 1B 00 15 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356044.894892] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356044.894942] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356044.895056] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0F 00 00 00 80
+[1797356044.895117] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 10 00 09 01 1D 00 00 0E 00 16 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356044.898770] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 11 00 00 00 80
+[1797356045.901972] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0F 00 07 01 1D 00 00 1C 00 15 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356045.902133] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356045.902143] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356045.902234] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 10 00 00 00 80
+[1797356045.902286] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 11 00 09 01 1D 00 00 0E 00 16 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356045.906681] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 12 00 00 00 80
+[1797356046.911304] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 10 00 07 01 1D 00 00 1D 00 15 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356046.911442] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356046.911454] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356046.911552] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 11 00 00 00 80
+[1797356046.911598] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 12 00 09 01 1D 00 00 0E 00 16 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356046.915033] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 13 00 00 00 80
+[1797356047.917507] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 11 00 07 01 1D 00 00 1E 00 15 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356047.917648] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356047.917662] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356047.917760] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 12 00 00 00 80
+[1797356047.917806] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 13 00 09 01 1D 00 00 0E 00 16 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356047.921860] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 14 00 00 00 80
+[1797356048.932473] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 12 00 07 01 1D 00 00 1F 00 15 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356048.932620] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356048.932630] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356048.932729] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 13 00 00 00 80
+[1797356048.932777] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 14 00 09 01 1D 00 00 0E 00 16 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356048.936891] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 15 00 00 00 80
+[1797356049.939332] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 13 00 07 01 1D 00 00 20 00 15 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356049.939470] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356049.939482] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356049.939575] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 14 00 00 00 80
+[1797356049.939621] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 15 00 09 01 1D 00 00 0E 00 16 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356049.943697] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 16 00 00 00 80
+[1797356050.949786] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 14 00 07 01 1D 00 00 21 00 15 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 7E D2 2E
+[1797356050.949941] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356050.949959] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356050.950046] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 15 00 00 00 80
+[1797356050.950087] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 16 00 09 01 1D 00 00 0E 00 16 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356050.953790] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 17 00 00 00 80
+[1797356051.958442] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 15 00 07 01 1D 00 00 22 00 15 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356051.958585] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356051.958595] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356051.958696] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 16 00 00 00 80
+[1797356051.958745] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 17 00 09 01 1D 00 00 0E 00 16 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356051.963916] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 18 00 00 00 80
+[1797356052.968453] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 16 00 07 01 1D 00 00 23 00 15 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356052.968595] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356052.968605] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356052.968688] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 17 00 00 00 80
+[1797356052.968727] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 18 00 09 01 1D 00 00 0E 00 16 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356052.972708] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 19 00 00 00 80
+[1797356053.983452] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 17 00 07 01 1D 00 00 24 00 15 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356053.983600] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356053.983612] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356053.983711] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 18 00 00 00 80
+[1797356053.983764] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 19 00 09 01 1D 00 00 0E 00 16 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356053.988490] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1A 00 00 00 80
+[1797356054.990182] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 18 00 07 01 1D 00 00 25 00 15 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356054.990325] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356054.990337] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356054.990437] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 19 00 00 00 80
+[1797356054.990489] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 1A 00 09 01 1D 00 00 0E 00 16 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356054.994794] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1B 00 00 00 80
+[1797356055.999504] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 19 00 07 01 1D 00 00 26 00 15 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356055.999645] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356055.999656] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356055.999743] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1A 00 00 00 80
+[1797356055.999785] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 1B 00 09 01 1D 00 00 0E 00 16 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356056.004309] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1C 00 00 00 80
+[1797356057.013077] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1A 00 07 01 1D 00 00 27 00 15 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356057.013220] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356057.013235] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356057.013333] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1B 00 00 00 80
+[1797356057.013408] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 1C 00 09 01 1D 00 00 0E 00 16 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356057.017901] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1D 00 00 00 80
+[1797356058.022742] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1B 00 07 01 1D 00 00 28 00 15 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356058.022886] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356058.022896] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356058.022989] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1C 00 00 00 80
+[1797356058.023037] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 1D 00 09 01 1D 00 00 0E 00 16 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356058.027283] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1E 00 00 00 80
+[1797356059.031761] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1C 00 07 01 1D 00 00 29 00 15 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 7E D2 2E
+[1797356059.031903] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356059.031916] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356059.032004] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1D 00 00 00 80
+[1797356059.032051] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 1E 00 09 01 1D 00 00 0E 00 16 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356059.036343] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1F 00 00 00 80
+[1797356060.046149] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1D 00 07 01 1D 00 00 2A 00 15 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356060.046288] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356060.046300] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356060.046392] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1E 00 00 00 80
+[1797356060.046442] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 1F 00 09 01 1D 00 00 0E 00 16 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356060.051007] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 20 00 00 00 80
+[1797356061.052325] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1E 00 07 01 1D 00 00 2B 00 15 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356061.052470] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356061.052482] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356061.052571] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1F 00 00 00 80
+[1797356061.052616] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 20 00 09 01 1D 00 00 0E 00 16 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356061.057018] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 21 00 00 00 80
+[1797356062.068814] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1F 00 07 01 1D 00 00 2C 00 15 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356062.068954] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356062.068966] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356062.069051] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 20 00 00 00 80
+[1797356062.069091] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 21 00 09 01 1D 00 00 0E 00 16 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356062.073151] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 22 00 00 00 80
+[1797356063.075508] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 20 00 07 01 1D 00 00 2D 00 15 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356063.075651] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356063.075661] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356063.075745] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 21 00 00 00 80
+[1797356063.075785] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 22 00 09 01 1D 00 00 0E 00 16 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356063.079722] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 23 00 00 00 80
+[1797356064.085023] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 21 00 07 01 1D 00 00 2E 00 15 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356064.085166] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356064.085182] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356064.085266] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 22 00 00 00 80
+[1797356064.085310] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 23 00 09 01 1D 00 00 0E 00 16 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356064.089895] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 24 00 00 00 80
+[1797356065.098897] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 22 00 07 01 1D 00 00 2F 00 15 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356065.099046] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356065.099059] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356065.099177] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 23 00 00 00 80
+[1797356065.099230] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 24 00 09 01 1D 00 00 0E 00 16 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356065.103721] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 25 00 00 00 80
+[1797356066.111358] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 23 00 07 01 1D 00 00 30 00 15 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356066.111500] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356066.111509] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356066.111618] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 24 00 00 00 80
+[1797356066.111667] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 25 00 09 01 1D 00 00 0E 00 16 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356066.115618] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 26 00 00 00 80
+[1797356067.118666] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 24 00 07 01 1D 00 00 31 00 15 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 7E D2 2E
+[1797356067.118799] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356067.118808] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356067.118943] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 25 00 00 00 80
+[1797356067.119005] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 26 00 09 01 1D 00 00 0E 00 16 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356067.122432] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 27 00 00 00 80
+[1797356068.124544] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 25 00 07 01 1D 00 00 32 00 15 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356068.124691] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356068.124706] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356068.124787] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 26 00 00 00 80
+[1797356068.124828] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 27 00 09 01 1D 00 00 0E 00 16 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356068.129252] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 28 00 00 00 80
+[1797356069.131791] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 26 00 07 01 1D 00 00 33 00 15 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356069.131942] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356069.131957] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356069.132043] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 27 00 00 00 80
+[1797356069.132118] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 28 00 09 01 1D 00 00 0E 00 16 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356069.136549] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 29 00 00 00 80
+[1797356070.141339] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 27 00 07 01 1D 00 00 34 00 15 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356070.141488] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356070.141497] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356070.141576] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 28 00 00 00 80
+[1797356070.141612] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 29 00 09 01 1D 00 00 0E 00 16 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356070.145496] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 2A 00 00 00 80
+[1797356071.146775] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 28 00 07 01 1D 00 00 35 00 15 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356071.146900] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356071.146909] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356071.146994] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 29 00 00 00 80
+[1797356071.147031] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 2A 00 09 01 1D 00 00 0E 00 16 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356071.150062] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 2B 00 00 00 80
+[1797356072.151000] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 12, data: 
+0000: 81 00 00 00 03 01 04 00 00 02 FF FE
+[1797356072.152644] info     | Root.cpp           | delete_client            | delete                 | client_key: 0xAAAABBBB
+[1797356072.152674] info     | SessionManager.hpp | destroy_session          | session closed         | client_key: 0xAAAABBBB, address: 127.0.0.1:17607
+[1797356072.152779] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0x00000000, len: 14, data: 
+0000: 81 00 00 00 05 01 06 00 00 02 FF FE 00 00
+[1797356074.215108] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 24, data: 
+0000: 80 00 00 00 00 01 10 00 58 52 43 45 01 00 01 0F AA AA BB BB 81 00 FC 01
+[1797356074.215157] info     | Root.cpp           | create_client            | create                 | client_key: 0xAAAABBBB, session_id: 0x81
+[1797356074.215172] info     | SessionManager.hpp | establish_session        | session established    | client_key: 0xAAAABBBB, address: 127.0.0.1:64459
+[1797356074.215224] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 19, data: 
+0000: 81 00 00 00 04 01 0B 00 00 00 58 52 43 45 01 00 01 0F 00
+[1797356074.219826] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 388, data: 
+0000: 81 80 00 00 01 05 68 00 00 0A 00 11 01 02 00 00 59 00 00 00 3C 64 64 73 3E 3C 70 61 72 74 69 63
+0020: 69 70 61 6E 74 3E 3C 72 74 70 73 3E 3C 6E 61 6D 65 3E 64 65 66 61 75 6C 74 5F 78 72 63 65 5F 70
+0040: 61 72 74 69 63 69 70 61 6E 74 3C 2F 6E 61 6D 65 3E 3C 2F 72 74 70 73 3E 3C 2F 70 61 72 74 69 63
+0060: 69 70 61 6E 74 3E 3C 2F 64 64 73 3E 00 00 00 00 01 05 64 00 00 0B 00 12 02 02 00 00 56 00 00 00
+0080: 3C 64 64 73 3E 3C 74 6F 70 69 63 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69
+00A0: 63 3C 2F 6E 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61
+00C0: 74 61 54 79 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 64 73 3E 00 00 11 01 05 0F 00 00 0C 00 13
+00E0: 03 02 00 00 01 00 00 00 00 00 11 00 01 05 92 00 00 0D 00 15 05 02 00 00 84 00 00 00 3C 64 64 73
+0100: 3E 3C 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 74 6F 70 69 63 3E 3C 6B 69 6E 64 3E 4E 4F 5F 4B 45
+0120: 59 3C 2F 6B 69 6E 64 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69 63 3C 2F 6E
+0140: 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61 74 61 54 79
+0160: 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 2F 64 64 73 3E 00
+0180: 00 13 00 00
+[1797356074.220941] info     | ProxyClient.cpp    | create_participant       | participant created    | client_key: 0xAAAABBBB, participant_id: 0x001(1)
+[1797356074.220980] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 00 00 05 01 06 00 00 0A 00 11 00 00
+[1797356074.220996] info     | ProxyClient.cpp    | create_topic             | topic created          | client_key: 0xAAAABBBB, topic_id: 0x001(2), participant_id: 0x001(1)
+[1797356074.221008] info     | ProxyClient.cpp    | create_publisher         | publisher created      | client_key: 0xAAAABBBB, publisher_id: 0x001(3), participant_id: 0x001(1)
+[1797356074.221030] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 01 00 05 01 06 00 00 0B 00 12 00 00
+[1797356074.221049] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 02 00 05 01 06 00 00 0C 00 13 00 00
+[1797356074.221134] info     | ProxyClient.cpp    | create_datawriter        | datawriter created     | client_key: 0xAAAABBBB, datawriter_id: 0x001(5), publisher_id: 0x001(3)
+[1797356074.221172] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 03 00 05 01 06 00 00 0D 00 15 00 00
+[1797356074.221183] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356074.222420] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356074.223009] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356074.223404] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356074.223857] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356074.225090] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 01 00 07 01 1D 00 00 0E 00 15 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356074.225109] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356074.225156] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356075.237270] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 02 00 07 01 1D 00 00 0F 00 15 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356075.237404] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356075.237416] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356075.237502] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356075.237541] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 2B 00 09 01 1D 00 00 0E 00 16 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356075.240338] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0B 01 05 00 2B 00 2B 00 80
+[1797356075.241986] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 2C 00 00 00 80
+[1797356075.243720] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 2C 00 00 00 80
+[1797356076.243126] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 03 00 07 01 1D 00 00 10 00 15 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356076.243260] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356076.243269] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356076.243356] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356076.243396] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 2C 00 09 01 1D 00 00 0E 00 16 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356076.247080] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 2D 00 00 00 80
+[1797356077.255927] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 04 00 07 01 1D 00 00 11 00 15 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 1E 11 40
+[1797356077.256082] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356077.256094] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356077.256169] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 05 00 00 00 80
+[1797356077.256210] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 2D 00 09 01 1D 00 00 0E 00 16 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356077.259459] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 2E 00 00 00 80
+[1797356078.261636] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 05 00 07 01 1D 00 00 12 00 15 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356078.261770] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356078.261782] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356078.261856] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 06 00 00 00 80
+[1797356078.261918] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 2E 00 09 01 1D 00 00 0E 00 16 05 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356078.265200] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 2F 00 00 00 80
+[1797356079.269185] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 06 00 07 01 1D 00 00 13 00 15 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356079.269328] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356079.269341] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356079.269435] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 07 00 00 00 80
+[1797356079.269508] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 2F 00 09 01 1D 00 00 0E 00 16 06 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356079.275059] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 30 00 00 00 80
+[1797356080.288449] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 07 00 07 01 1D 00 00 14 00 15 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356080.288589] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356080.288606] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356080.288693] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 08 00 00 00 80
+[1797356080.288739] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 30 00 09 01 1D 00 00 0E 00 16 07 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356080.294285] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 31 00 00 00 80
+[1797356081.298950] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 08 00 07 01 1D 00 00 15 00 15 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356081.299092] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356081.299102] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356081.299196] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 09 00 00 00 80
+[1797356081.299236] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 31 00 09 01 1D 00 00 0E 00 16 08 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356081.303230] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 32 00 00 00 80
+[1797356082.311067] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 09 00 07 01 1D 00 00 16 00 15 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356082.311212] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356082.311224] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356082.311318] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0A 00 00 00 80
+[1797356082.311364] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 32 00 09 01 1D 00 00 0E 00 16 09 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356082.315466] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 33 00 00 00 80
+[1797356083.319403] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0A 00 07 01 1D 00 00 17 00 15 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356083.319550] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356083.319566] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356083.319671] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0B 00 00 00 80
+[1797356083.319726] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 33 00 09 01 1D 00 00 0E 00 16 0A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356083.323831] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 34 00 00 00 80
+[1797356084.328998] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0B 00 07 01 1D 00 00 18 00 15 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356084.329138] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356084.329149] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356084.329231] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0C 00 00 00 80
+[1797356084.329268] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 34 00 09 01 1D 00 00 0E 00 16 0B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356084.332299] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 35 00 00 00 80
+[1797356085.339562] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0C 00 07 01 1D 00 00 19 00 15 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 1E 11 40
+[1797356085.339692] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356085.339706] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356085.339775] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0D 00 00 00 80
+[1797356085.339808] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 35 00 09 01 1D 00 00 0E 00 16 0C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356085.342675] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 36 00 00 00 80
+[1797356086.347510] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0D 00 07 01 1D 00 00 1A 00 15 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356086.347630] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356086.347644] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356086.347703] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0E 00 00 00 80
+[1797356086.347730] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 36 00 09 01 1D 00 00 0E 00 16 0D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356086.350220] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 37 00 00 00 80
+[1797356087.351974] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0E 00 07 01 1D 00 00 1B 00 15 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356087.352278] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356087.352335] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356087.352586] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 0F 00 00 00 80
+[1797356087.352645] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 37 00 09 01 1D 00 00 0E 00 16 0E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356087.357337] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 38 00 00 00 80
+[1797356088.364204] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 0F 00 07 01 1D 00 00 1C 00 15 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356088.364357] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356088.364370] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356088.364471] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 10 00 00 00 80
+[1797356088.364514] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 38 00 09 01 1D 00 00 0E 00 16 0F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356088.368745] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 39 00 00 00 80
+[1797356089.372067] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 10 00 07 01 1D 00 00 1D 00 15 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356089.372219] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356089.372230] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356089.372338] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 11 00 00 00 80
+[1797356089.372388] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 39 00 09 01 1D 00 00 0E 00 16 10 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356089.376493] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 3A 00 00 00 80
+[1797356090.385292] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 11 00 07 01 1D 00 00 1E 00 15 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356090.385439] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356090.385454] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356090.385539] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 12 00 00 00 80
+[1797356090.385585] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 3A 00 09 01 1D 00 00 0E 00 16 11 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356090.389844] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 3B 00 00 00 80
+[1797356091.395027] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 12 00 07 01 1D 00 00 1F 00 15 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356091.395172] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356091.395187] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356091.395292] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 13 00 00 00 80
+[1797356091.395342] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 3B 00 09 01 1D 00 00 0E 00 16 12 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356091.399475] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 3C 00 00 00 80
+[1797356092.402570] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 13 00 07 01 1D 00 00 20 00 15 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356092.402713] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356092.402726] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356092.402816] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 14 00 00 00 80
+[1797356092.402863] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 3C 00 09 01 1D 00 00 0E 00 16 13 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356092.406661] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 3D 00 00 00 80
+[1797356093.413250] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 14 00 07 01 1D 00 00 21 00 15 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 1E 11 40
+[1797356093.413392] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356093.413401] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356093.413495] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 15 00 00 00 80
+[1797356093.413540] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 3D 00 09 01 1D 00 00 0E 00 16 14 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356093.417909] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 3E 00 00 00 80
+[1797356094.420435] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 15 00 07 01 1D 00 00 22 00 15 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356094.420577] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356094.420591] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356094.420690] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 16 00 00 00 80
+[1797356094.420735] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 3E 00 09 01 1D 00 00 0E 00 16 15 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356094.424588] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 3F 00 00 00 80
+[1797356095.427379] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 16 00 07 01 1D 00 00 23 00 15 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356095.427525] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356095.427538] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356095.427630] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 17 00 00 00 80
+[1797356095.427675] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 3F 00 09 01 1D 00 00 0E 00 16 16 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356095.432447] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 40 00 00 00 80
+[1797356096.434017] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 17 00 07 01 1D 00 00 24 00 15 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356096.434163] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356096.434174] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356096.434267] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 18 00 00 00 80
+[1797356096.434313] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 40 00 09 01 1D 00 00 0E 00 16 17 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356096.439454] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 41 00 00 00 80
+[1797356097.443785] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 18 00 07 01 1D 00 00 25 00 15 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356097.443930] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356097.443945] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356097.444064] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 19 00 00 00 80
+[1797356097.444111] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 41 00 09 01 1D 00 00 0E 00 16 18 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356097.448361] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 42 00 00 00 80
+[1797356098.455217] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 19 00 07 01 1D 00 00 26 00 15 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356098.455365] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356098.455382] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356098.455475] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1A 00 00 00 80
+[1797356098.455518] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 42 00 09 01 1D 00 00 0E 00 16 19 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356098.459404] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 43 00 00 00 80
+[1797356099.461727] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1A 00 07 01 1D 00 00 27 00 15 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356099.461878] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356099.461893] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356099.462000] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1B 00 00 00 80
+[1797356099.462093] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 43 00 09 01 1D 00 00 0E 00 16 1A 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356099.466806] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 44 00 00 00 80
+[1797356100.469694] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1B 00 07 01 1D 00 00 28 00 15 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356100.469846] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356100.469892] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356100.469973] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1C 00 00 00 80
+[1797356100.470034] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 44 00 09 01 1D 00 00 0E 00 16 1B 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356100.474169] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 45 00 00 00 80
+[1797356101.476478] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1C 00 07 01 1D 00 00 29 00 15 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 1E 11 40
+[1797356101.476629] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356101.476643] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356101.476769] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1D 00 00 00 80
+[1797356101.476833] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 45 00 09 01 1D 00 00 0E 00 16 1C 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356101.480531] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 46 00 00 00 80
+[1797356102.484472] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1D 00 07 01 1D 00 00 2A 00 15 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356102.484614] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356102.484625] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356102.484723] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1E 00 00 00 80
+[1797356102.484769] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 46 00 09 01 1D 00 00 0E 00 16 1D 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356102.488821] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 47 00 00 00 80
+[1797356103.492654] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1E 00 07 01 1D 00 00 2B 00 15 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356103.492789] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356103.492801] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356103.492904] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 1F 00 00 00 80
+[1797356103.492960] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 47 00 09 01 1D 00 00 0E 00 16 1E 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356103.496326] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 48 00 00 00 80
+[1797356104.508393] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 1F 00 07 01 1D 00 00 2C 00 15 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356104.508537] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356104.508586] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356104.508712] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 20 00 00 00 80
+[1797356104.508768] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 48 00 09 01 1D 00 00 0E 00 16 1F 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356104.513550] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 49 00 00 00 80
+[1797356105.524501] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 20 00 07 01 1D 00 00 2D 00 15 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356105.524647] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356105.524657] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356105.524757] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 21 00 00 00 80
+[1797356105.524808] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 49 00 09 01 1D 00 00 0E 00 16 20 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356105.528260] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 4A 00 00 00 80
+[1797356106.533713] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 21 00 07 01 1D 00 00 2E 00 15 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356106.533860] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356106.533871] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356106.533957] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 22 00 00 00 80
+[1797356106.533998] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 4A 00 09 01 1D 00 00 0E 00 16 21 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356106.537313] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 4B 00 00 00 80
+[1797356107.540322] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 22 00 07 01 1D 00 00 2F 00 15 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356107.540446] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356107.540455] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356107.540552] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 23 00 00 00 80
+[1797356107.540599] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 4B 00 09 01 1D 00 00 0E 00 16 22 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356107.543329] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 4C 00 00 00 80
+[1797356108.546493] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 23 00 07 01 1D 00 00 30 00 15 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356108.546808] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356108.546851] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356108.546983] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 24 00 00 00 80
+[1797356108.547113] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 4C 00 09 01 1D 00 00 0E 00 16 23 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356108.549570] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 4D 00 00 00 80
+[1797356109.559845] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 24 00 07 01 1D 00 00 31 00 15 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 1E 11 40
+[1797356109.560006] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356109.560021] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356109.560175] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 25 00 00 00 80
+[1797356109.560232] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 4D 00 09 01 1D 00 00 0E 00 16 24 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356109.564798] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 4E 00 00 00 80
+[1797356110.567890] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 25 00 07 01 1D 00 00 32 00 15 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 08 00 00
+[1797356110.568028] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356110.568040] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356110.568140] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 26 00 00 00 80
+[1797356110.568190] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 4E 00 09 01 1D 00 00 0E 00 16 25 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356110.573417] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 4F 00 00 00 80
+[1797356111.574498] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 26 00 07 01 1D 00 00 33 00 15 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 FF FF FF
+[1797356111.574664] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356111.574682] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356111.574785] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 4F 00 09 01 1D 00 00 0E 00 16 26 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356111.574832] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 27 00 00 00 80
+[1797356111.579231] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 50 00 00 00 80
+[1797356112.583860] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 27 00 07 01 1D 00 00 34 00 15 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356112.584004] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356112.584017] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356112.584118] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 28 00 00 00 80
+[1797356112.584175] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 50 00 09 01 1D 00 00 0E 00 16 27 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356112.588518] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 51 00 00 00 80
+[1797356113.589464] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 28 00 07 01 1D 00 00 35 00 15 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 3E 3C 72
+[1797356113.589612] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356113.589625] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356113.589745] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 29 00 00 00 80
+[1797356113.589844] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 51 00 09 01 1D 00 00 0E 00 16 28 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356113.594172] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 52 00 00 00 80
+[1797356114.595815] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 12, data: 
+0000: 81 00 00 00 03 01 04 00 00 02 FF FE
+[1797356114.597916] info     | Root.cpp           | delete_client            | delete                 | client_key: 0xAAAABBBB
+[1797356114.597950] info     | SessionManager.hpp | destroy_session          | session closed         | client_key: 0xAAAABBBB, address: 127.0.0.1:64459
+[1797356114.598079] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0x00000000, len: 14, data: 
+0000: 81 00 00 00 05 01 06 00 00 02 FF FE 00 00
+[1797356116.662113] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0x00000000, len: 24, data: 
+0000: 80 00 00 00 00 01 10 00 58 52 43 45 01 00 01 0F AA AA BB BB 81 00 FC 01
+[1797356116.662166] info     | Root.cpp           | create_client            | create                 | client_key: 0xAAAABBBB, session_id: 0x81
+[1797356116.662183] info     | SessionManager.hpp | establish_session        | session established    | client_key: 0xAAAABBBB, address: 127.0.0.1:47582
+[1797356116.662233] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 19, data: 
+0000: 81 00 00 00 04 01 0B 00 00 00 58 52 43 45 01 00 01 0F 00
+[1797356116.665996] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 388, data: 
+0000: 81 80 00 00 01 05 68 00 00 0A 00 11 01 02 00 00 59 00 00 00 3C 64 64 73 3E 3C 70 61 72 74 69 63
+0020: 69 70 61 6E 74 3E 3C 72 74 70 73 3E 3C 6E 61 6D 65 3E 64 65 66 61 75 6C 74 5F 78 72 63 65 5F 70
+0040: 61 72 74 69 63 69 70 61 6E 74 3C 2F 6E 61 6D 65 3E 3C 2F 72 74 70 73 3E 3C 2F 70 61 72 74 69 63
+0060: 69 70 61 6E 74 3E 3C 2F 64 64 73 3E 00 00 00 00 01 05 64 00 00 0B 00 12 02 02 00 00 56 00 00 00
+0080: 3C 64 64 73 3E 3C 74 6F 70 69 63 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69
+00A0: 63 3C 2F 6E 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61
+00C0: 74 61 54 79 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 64 73 3E 00 00 11 01 05 0F 00 00 0C 00 13
+00E0: 03 02 00 00 01 00 00 00 00 00 11 00 01 05 92 00 00 0D 00 15 05 02 00 00 84 00 00 00 3C 64 64 73
+0100: 3E 3C 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 74 6F 70 69 63 3E 3C 6B 69 6E 64 3E 4E 4F 5F 4B 45
+0120: 59 3C 2F 6B 69 6E 64 3E 3C 6E 61 6D 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 54 6F 70 69 63 3C 2F 6E
+0140: 61 6D 65 3E 3C 64 61 74 61 54 79 70 65 3E 48 65 6C 6C 6F 57 6F 72 6C 64 3C 2F 64 61 74 61 54 79
+0160: 70 65 3E 3C 2F 74 6F 70 69 63 3E 3C 2F 64 61 74 61 5F 77 72 69 74 65 72 3E 3C 2F 64 64 73 3E 00
+0180: 00 13 00 00
+[1797356116.666975] info     | ProxyClient.cpp    | create_participant       | participant created    | client_key: 0xAAAABBBB, participant_id: 0x001(1)
+[1797356116.667010] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 00 00 05 01 06 00 00 0A 00 11 00 00
+[1797356116.667026] info     | ProxyClient.cpp    | create_topic             | topic created          | client_key: 0xAAAABBBB, topic_id: 0x001(2), participant_id: 0x001(1)
+[1797356116.667037] info     | ProxyClient.cpp    | create_publisher         | publisher created      | client_key: 0xAAAABBBB, publisher_id: 0x001(3), participant_id: 0x001(1)
+[1797356116.667095] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 01 00 05 01 06 00 00 0B 00 12 00 00
+[1797356116.667113] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 02 00 05 01 06 00 00 0C 00 13 00 00
+[1797356116.667133] info     | ProxyClient.cpp    | create_datawriter        | datawriter created     | client_key: 0xAAAABBBB, datawriter_id: 0x001(5), publisher_id: 0x001(3)
+[1797356116.667161] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 14, data: 
+0000: 81 80 03 00 05 01 06 00 00 0D 00 15 00 00
+[1797356116.667177] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356116.668347] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 01 00 00 00 80
+[1797356116.668904] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356116.669260] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356116.669606] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356116.670578] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 01 00 07 01 1D 00 00 0E 00 15 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356116.670598] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 01 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356116.670623] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 02 00 00 00 80
+[1797356117.683549] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 02 00 07 01 1D 00 00 0F 00 15 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356117.683681] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356117.683696] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356117.683783] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 03 00 00 00 80
+[1797356117.683828] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 52 00 09 01 1D 00 00 0E 00 16 02 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356117.687127] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 53 00 00 00 80
+[1797356118.691155] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 03 00 07 01 1D 00 00 10 00 15 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 00 00 00
+[1797356118.691294] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356118.691305] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356118.691397] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 04 00 00 00 80
+[1797356118.691448] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 53 00 09 01 1D 00 00 0E 00 16 03 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356118.694472] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 54 00 00 00 80
+[1797356119.696411] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xAAAABBBB, len: 40, data: 
+0000: 81 80 04 00 07 01 1D 00 00 11 00 15 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00 1E E0 C9
+[1797356119.696546] debug    | DataWriter.cpp     | write                    | [** <<DDS>> **]        | client_key: 0x00000001, len: 25, data: 
+0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356119.696561] debug    | DataReader.cpp     | read_fn                  | [==>> DDS <<==]        | client_key: 0x00000001, len: 25, data: 
+0000: 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F 72 6C 64 21 00
+[1797356119.696647] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xAAAABBBB, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 05 00 00 00 80
+[1797356119.696686] debug    | UDPv4AgentLinux.cpp | send_message             | [** <<UDP>> **]        | client_key: 0xCCCCDDDD, len: 37, data: 
+0000: 81 80 54 00 09 01 1D 00 00 0E 00 16 04 00 00 00 11 00 00 00 48 65 6C 6C 6F 20 44 44 53 20 77 6F
+0020: 72 6C 64 21 00
+[1797356119.700796] debug    | UDPv4AgentLinux.cpp | recv_message             | [==>> UDP <<==]        | client_key: 0xCCCCDDDD, len: 13, data: 
+0000: 81 00 00 00 0A 01 05 00 55 00 00 00 80
